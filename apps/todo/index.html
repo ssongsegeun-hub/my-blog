@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>할 일 목록</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app-shell">
+    <section class="app-card">
+      <header class="app-header">
+        <div>
+          <p class="eyebrow">Mini Web App</p>
+          <h1>할 일 목록</h1>
+          <p class="subtitle">오늘의 목표를 기록하고 체크해 보세요.</p>
+        </div>
+        <div class="stats">
+          <div class="stat-box">
+            <span>전체</span>
+            <strong id="total-count">0</strong>
+          </div>
+          <div class="stat-box">
+            <span>완료</span>
+            <strong id="done-count">0</strong>
+          </div>
+        </div>
+      </header>
+
+      <form id="todo-form" class="todo-form">
+        <input id="todo-input" type="text" placeholder="할 일을 입력하세요" maxlength="40" required />
+        <button type="submit">추가</button>
+      </form>
+
+      <ul id="todo-list" class="todo-list"></ul>
+      <p id="empty-message" class="empty-message">아직 할 일이 없어요. 새 목표를 추가해 보세요.</p>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

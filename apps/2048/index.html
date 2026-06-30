@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>2048 게임</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="game-shell">
+    <section class="game-card">
+      <header class="game-header">
+        <div>
+          <h1>2048</h1>
+          <p>방향키 또는 스와이프로 조작하세요.</p>
+        </div>
+        <div class="scoreboard">
+          <div class="score-box">
+            <span>점수</span>
+            <strong id="score">0</strong>
+          </div>
+          <div class="score-box">
+            <span>최고</span>
+            <strong id="best">0</strong>
+          </div>
+        </div>
+      </header>
+
+      <div class="controls">
+        <button id="new-game">새 게임</button>
+      </div>
+
+      <div class="tutorial">
+        <p>방향키 또는 스와이프로 이동하세요.</p>
+        <p>같은 숫자 타일을 합쳐 2048을 만들어 보세요.</p>
+      </div>
+
+      <div id="board" class="board" aria-label="2048 게임 보드"></div>
+      <p id="status" class="status">새 게임을 시작해 보세요.</p>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
